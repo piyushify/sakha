@@ -5,3 +5,5 @@ checkpoints/
 offline_wheels/
 data/private/
 .env
+data/*.sqlite3
+data/*.db
